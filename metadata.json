@@ -1,0 +1,6 @@
+{
+  "name": "Sabrine Khiari — Soins Infirmiers",
+  "description": "Soins infirmiers professionnels, humains et ponctuels par Sabrine Khiari, Infirmière Diplômée d'État et Infirmière Major à l'Hôpital Kassab (Tunisie). Pansements, injections, perfusions, prélèvements et suivi post-opératoire sur rendez-vous.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
